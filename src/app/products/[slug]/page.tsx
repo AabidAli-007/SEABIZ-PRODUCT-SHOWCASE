@@ -152,7 +152,7 @@ export default async function ProductDetailPage({
               KEY <span className="text-[var(--color-text-secondary)]">FEATURES</span>
             </h3>
             <ul className="space-y-6">
-              {product.features.map((feature, i) => (
+              {product.features.map((feature: string, i: number) => (
                 <li key={i} className="flex items-start bg-[var(--color-surface)] p-6 border border-white/5">
                   <CheckCircle size={24} className="text-[var(--color-magenta)] mr-4 flex-shrink-0" />
                   <span className="text-[var(--color-text-primary)] text-lg font-medium">{feature}</span>
@@ -165,7 +165,7 @@ export default async function ProductDetailPage({
               TECH <span className="text-[var(--color-text-secondary)]">SPECS</span>
             </h3>
             <div className="border border-white/10">
-              {Object.entries(product.specifications).map(([key, value], i) => (
+              {Object.entries(product.specifications as Record<string, string>).map(([key, value]: [string, string], i: number) => (
                 <div key={key} className={`flex justify-between items-center p-6 bg-[var(--color-surface)] ${i !== 0 ? 'border-t border-white/10' : ''}`}>
                   <span className="font-bold text-[var(--color-text-secondary)] uppercase tracking-widest text-sm">{key}</span>
                   <span className="text-[var(--color-text-primary)] font-heading text-2xl tracking-wide">{value}</span>

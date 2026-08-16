@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Product } from "@/data/products";
+import type { Product } from "@/data/products";
 import { useState, useEffect } from "react";
 import type { MouseEvent } from "react";
 

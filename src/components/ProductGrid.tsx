@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence, LayoutGroup } from "framer-motion";
 import { ProductCard } from "./ProductCard";
-import { Product } from "@/data/products";
+import type { Product } from "@/data/products";
 import { Search } from "lucide-react";
 
 interface ProductGridProps {

@@ -1,0 +1,414 @@
+{
+  "totalProducts": 151,
+  "categories": 8,
+  "samples": [
+    {
+      "category": "BEVERAGES",
+      "count": 17,
+      "items": [
+        {
+          "slug": "tang-orange-instant-drink-mix-powder-pouch-500g",
+          "name": "TANG ORANGE DRINK POWDER 500g POUCH BY SEABIZ",
+          "displayCategory": "BEVERAGES",
+          "image": "/products/beverages/tang-orange-instant-drink-mix-powder-pouch-500g.jpg",
+          "exists": true,
+          "size": 50863,
+          "sourceUrl": "https://seabiz.sg/product/tang-orange-instant-drink-mix-powder-pouch-500g/"
+        },
+        {
+          "slug": "everest-tea-masala-50g-pack",
+          "name": "EVEREST TEA MASALA 50g PACK BY SEABIZ",
+          "displayCategory": "BEVERAGES",
+          "image": "/products/beverages/everest-tea-masala-50g-pack.jpg",
+          "exists": true,
+          "size": 68882,
+          "sourceUrl": "https://seabiz.sg/product/everest-tea-masala-50g-pack/"
+        },
+        {
+          "slug": "gits-instant-rice-dosa-breakfast-mix-200g",
+          "name": "GITS INSTANT RICE DOSA BREAKFAST MIX 200g BY SEABIZ",
+          "displayCategory": "BEVERAGES",
+          "image": "/products/grocery/gits-instant-rice-dosa-breakfast-mix-200g.jpg",
+          "exists": true,
+          "size": 57054,
+          "sourceUrl": "https://seabiz.sg/product/gits-instant-rice-dosa-breakfast-mix-200g/"
+        },
+        {
+          "slug": "brooke-bond-taj-mahal-tea-bags-100pcs-pack",
+          "name": "BROOKE BOND TAJ MAHAL TEA 100 BAGS PACK BY SEABIZ",
+          "displayCategory": "BEVERAGES",
+          "image": "/products/beverages/brooke-bond-taj-mahal-tea-bags-100pcs-pack.jpg",
+          "exists": true,
+          "size": 99364,
+          "sourceUrl": "https://seabiz.sg/product/brooke-bond-taj-mahal-tea-bags-100pcs-pack/"
+        },
+        {
+          "slug": "brooke-bond-red-label-tea-500g-pack",
+          "name": "BROOKE BOND RED LABEL TEA 500g PACK BY SEABIZ",
+          "displayCategory": "BEVERAGES",
+          "image": "/products/beverages/brooke-bond-red-label-tea-500g-pack.jpg",
+          "exists": true,
+          "size": 39112,
+          "sourceUrl": "https://seabiz.sg/product/brooke-bond-red-label-tea-500g-pack/"
+        }
+      ]
+    },
+    {
+      "category": "DAIRY",
+      "count": 7,
+      "items": [
+        {
+          "slug": "amul-ghee-pure-1l-tin",
+          "name": "AMUL GHEE PURE 1L TIN BY SEABIZ",
+          "displayCategory": "DAIRY",
+          "image": "/products/dairy/amul-ghee-pure-1l-tin.jpg",
+          "exists": true,
+          "size": 76913,
+          "sourceUrl": "https://seabiz.sg/product/amul-ghee-pure-1l-tin/"
+        },
+        {
+          "slug": "amul-masri-spiced-buttermilk-1l-pack",
+          "name": "AMUL MASTI SPICED BUTTERMILK 1L PACK BY SEABIZ",
+          "displayCategory": "DAIRY",
+          "image": "/products/dairy/amul-masri-spiced-buttermilk-1l-pack.jpg",
+          "exists": true,
+          "size": 48554,
+          "sourceUrl": "https://seabiz.sg/product/amul-masri-spiced-buttermilk-1l-pack/"
+        },
+        {
+          "slug": "mdh-butter-chicken-masala-100g-pack",
+          "name": "MDH BUTTER CHICKEN MASALA 100g PACK BY SEABIZ",
+          "displayCategory": "DAIRY",
+          "image": "/products/masala-spices/mdh-butter-chicken-masala-100g-pack.jpg",
+          "exists": true,
+          "size": 129491,
+          "sourceUrl": "https://seabiz.sg/product/mdh-butter-chicken-masala-100g-pack/"
+        },
+        {
+          "slug": "india-gate-classic-basmati-rice-5kg-bag",
+          "name": "INDIA GATE CLASSIC BASMATI RICE 5kg BAG BY SEABIZ",
+          "displayCategory": "DAIRY",
+          "image": "/products/dairy/india-gate-classic-basmati-rice-5kg-bag.jpg",
+          "exists": true,
+          "size": 90578,
+          "sourceUrl": "https://seabiz.sg/product/india-gate-classic-basmati-rice-5kg-bag/"
+        },
+        {
+          "slug": "amul-lassi-1l-carton-pack-of-12",
+          "name": "AMUL LASSI 1L CARTON PACK OF 12pcs BY SEABIZ",
+          "displayCategory": "DAIRY",
+          "image": "/products/dairy/amul-lassi-1l-carton-pack-of-12.jpg",
+          "exists": true,
+          "size": 51376,
+          "sourceUrl": "https://seabiz.sg/product/amul-lassi-1l-carton-pack-of-12/"
+        }
+      ]
+    },
+    {
+      "category": "GROCERY",
+      "count": 19,
+      "items": [
+        {
+          "slug": "india-gate-rozana-basmati-rice-5kg-bag",
+          "name": "INDIA GATE ROZANA BASMATI RICE 5kg BAG BY SEABIZ",
+          "displayCategory": "GROCERY",
+          "image": "/products/grocery/india-gate-rozana-basmati-rice-5kg-bag.jpg",
+          "exists": true,
+          "size": 73818,
+          "sourceUrl": "https://seabiz.sg/product/india-gate-rozana-basmati-rice-5kg-bag/"
+        },
+        {
+          "slug": "india-gate-dubar-basmati-rice-5kg-bag",
+          "name": "INDIA GATE DUBAR BASMATI RICE 5kg BAG BY SEABIZ",
+          "displayCategory": "GROCERY",
+          "image": "/products/grocery/india-gate-dubar-basmati-rice-5kg-bag.jpg",
+          "exists": true,
+          "size": 76751,
+          "sourceUrl": "https://seabiz.sg/product/india-gate-dubar-basmati-rice-5kg-bag/"
+        },
+        {
+          "slug": "maggi-curry-flavour-noodles-70g-pack",
+          "name": "MAGGI CURRY FLAVOUR NOODLES 70g, 60pcs BY SEABIZ",
+          "displayCategory": "GROCERY",
+          "image": "/products/grocery/maggi-curry-flavour-noodles-70g-pack.jpg",
+          "exists": true,
+          "size": 172496,
+          "sourceUrl": "https://seabiz.sg/product/maggi-curry-flavour-noodles-70g-pack/"
+        },
+        {
+          "slug": "priya-tomato-pickle-with-garlic-300g-jar",
+          "name": "PRIYA TOMATO PICKLE WITH GARLIC 300g JAR BY SEABIZ",
+          "displayCategory": "GROCERY",
+          "image": "/products/grocery/priya-tomato-pickle-with-garlic-300g-jar.jpg",
+          "exists": true,
+          "size": 21635,
+          "sourceUrl": "https://seabiz.sg/product/priya-tomato-pickle-with-garlic-300g-jar/"
+        },
+        {
+          "slug": "priya-red-chilli-pickle-without-garlic-300g-jar",
+          "name": "PRIYA RED CHILLI PICKLE WITHOUT GARLIC 300g JAR BY SEABIZ",
+          "displayCategory": "GROCERY",
+          "image": "/products/grocery/priya-red-chilli-pickle-without-garlic-300g-jar.jpg",
+          "exists": true,
+          "size": 27790,
+          "sourceUrl": "https://seabiz.sg/product/priya-red-chilli-pickle-without-garlic-300g-jar/"
+        }
+      ]
+    },
+    {
+      "category": "MASALA & SPICES",
+      "count": 46,
+      "items": [
+        {
+          "slug": "everest-tandoori-masala-100g-pack",
+          "name": "EVEREST TANDOORI CHICKEN MASALA 100g BY SEABIZ",
+          "displayCategory": "MASALA & SPICES",
+          "image": "/products/beverages/everest-tandoori-masala-100g-pack.jpg",
+          "exists": true,
+          "size": 107253,
+          "sourceUrl": "https://seabiz.sg/product/everest-tandoori-masala-100g-pack/"
+        },
+        {
+          "slug": "everest-rajma-masala-100g-pack",
+          "name": "EVEREST RAJMA MASALA 100g PACK BY SEABIZ",
+          "displayCategory": "MASALA & SPICES",
+          "image": "/products/masala-spices/everest-rajma-masala-100g-pack.jpg",
+          "exists": true,
+          "size": 97198,
+          "sourceUrl": "https://seabiz.sg/product/everest-rajma-masala-100g-pack/"
+        },
+        {
+          "slug": "everest-pav-bhaji-masala-100g-pack",
+          "name": "EVEREST PAV BHAJI MASALA 100g PACK BY SEABIZ",
+          "displayCategory": "MASALA & SPICES",
+          "image": "/products/masala-spices/everest-pav-bhaji-masala-100g-pack.jpg",
+          "exists": true,
+          "size": 57040,
+          "sourceUrl": "https://seabiz.sg/product/everest-pav-bhaji-masala-100g-pack/"
+        },
+        {
+          "slug": "everest-meat-masala-100g-pack",
+          "name": "EVEREST MEAT MASALA 100g PACK BY SEABIZ",
+          "displayCategory": "MASALA & SPICES",
+          "image": "/products/beverages/everest-meat-masala-100g-pack.jpg",
+          "exists": true,
+          "size": 59087,
+          "sourceUrl": "https://seabiz.sg/product/everest-meat-masala-100g-pack/"
+        },
+        {
+          "slug": "everest-kasuri-methi-25g-pack",
+          "name": "EVEREST KASURI METHI 25g PACK BY SEABIZ",
+          "displayCategory": "MASALA & SPICES",
+          "image": "/products/masala-spices/everest-kasuri-methi-25g-pack.jpg",
+          "exists": true,
+          "size": 92852,
+          "sourceUrl": "https://seabiz.sg/product/everest-kasuri-methi-25g-pack/"
+        }
+      ]
+    },
+    {
+      "category": "OTHER",
+      "count": 11,
+      "items": [
+        {
+          "slug": "gits-medu-vada-breakfast-mix-200g",
+          "name": "GITS MEDU VADA BREAKFAST MIX 200g BY SEABIZ",
+          "displayCategory": "OTHER",
+          "image": "/products/grocery/gits-medu-vada-breakfast-mix-200g.jpg",
+          "exists": true,
+          "size": 63265,
+          "sourceUrl": "https://seabiz.sg/product/gits-medu-vada-breakfast-mix-200g/"
+        },
+        {
+          "slug": "gits-jalebi-dessert-mix-100g-with-easy-maker-bottle",
+          "name": "GITS JALEBI DESSERT MIX 100g WITH EASY MAKER BOTTLE BY SEABIZ",
+          "displayCategory": "OTHER",
+          "image": "/products/grocery/gits-jalebi-dessert-mix-100g-with-easy-maker-bottle.jpg",
+          "exists": true,
+          "size": 58673,
+          "sourceUrl": "https://seabiz.sg/product/gits-jalebi-dessert-mix-100g-with-easy-maker-bottle/"
+        },
+        {
+          "slug": "shan-achar-gosht-50g-pack",
+          "name": "SHAN ACHAR GOSHT 50g PACK BY SEABIZ",
+          "displayCategory": "OTHER",
+          "image": "/products/masala-spices/shan-achar-gosht-50g-pack.jpg",
+          "exists": true,
+          "size": 61999,
+          "sourceUrl": "https://seabiz.sg/product/shan-achar-gosht-50g-pack/"
+        },
+        {
+          "slug": "vaseline-deep-moisture-body-lotion-400-ml",
+          "name": "VASELINE DEEP MOISTURE BODY LOTION 400ml BY SEABIZ",
+          "displayCategory": "OTHER",
+          "image": "/products/personal-care/vaseline-deep-moisture-body-lotion-400-ml.jpg",
+          "exists": true,
+          "size": 23387,
+          "sourceUrl": "https://seabiz.sg/product/vaseline-deep-moisture-body-lotion-400-ml/"
+        },
+        {
+          "slug": "gillete-mach3-shaving-cartridge-razor-blades-4-pcs",
+          "name": "GILLETE MACH3 SHAVING CARTRIDGE RAZOR BLADES 4PCS BY SEABIZ",
+          "displayCategory": "OTHER",
+          "image": "/products/personal-care/gillete-mach3-shaving-cartridge-razor-blades-4-pcs.jpg",
+          "exists": true,
+          "size": 103335,
+          "sourceUrl": "https://seabiz.sg/product/gillete-mach3-shaving-cartridge-razor-blades-4-pcs/"
+        }
+      ]
+    },
+    {
+      "category": "PERSONAL CARE",
+      "count": 7,
+      "items": [
+        {
+          "slug": "rexona-shower-fresh-under-arm-roll-on-50ml",
+          "name": "REXONA SHOWER FRESH UNDER ARM ROLL ON 50ml BY SEABIZ",
+          "displayCategory": "PERSONAL CARE",
+          "image": "/products/personal-care/rexona-shower-fresh-under-arm-roll-on-50ml.jpg",
+          "exists": true,
+          "size": 27069,
+          "sourceUrl": "https://seabiz.sg/product/rexona-shower-fresh-under-arm-roll-on-50ml/"
+        },
+        {
+          "slug": "nivea-men-fresh-active-deo-roll-on-50ml",
+          "name": "NIVEA MEN FRESH ACTIVE DEO ROLL ON 50ml BY SEABIZ",
+          "displayCategory": "PERSONAL CARE",
+          "image": "/products/personal-care/nivea-men-fresh-active-deo-roll-on-50ml.jpg",
+          "exists": true,
+          "size": 23972,
+          "sourceUrl": "https://seabiz.sg/product/nivea-men-fresh-active-deo-roll-on-50ml/"
+        },
+        {
+          "slug": "nivea-fresh-active-original-deodorant-for-men-150ml",
+          "name": "NIVEA FRESH ACTIVE DEODORANT 150ml BY SEABIZ",
+          "displayCategory": "PERSONAL CARE",
+          "image": "/products/personal-care/nivea-fresh-active-original-deodorant-for-men-150ml.jpg",
+          "exists": true,
+          "size": 28410,
+          "sourceUrl": "https://seabiz.sg/product/nivea-fresh-active-original-deodorant-for-men-150ml/"
+        },
+        {
+          "slug": "brut-original-deodorant-spray-for-men-200ml",
+          "name": "BRUT ORIGINAL DEODORANT SPRAY 200ml BY SEABIZ",
+          "displayCategory": "PERSONAL CARE",
+          "image": "/products/personal-care/brut-original-deodorant-spray-for-men-200ml.jpg",
+          "exists": true,
+          "size": 34523,
+          "sourceUrl": "https://seabiz.sg/product/brut-original-deodorant-spray-for-men-200ml/"
+        },
+        {
+          "slug": "clear-active-care-anti-dandruff-shampoo-350ml",
+          "name": "CLEAR ACTIVE CARE ANTI-DANDRUFF SHAMPOO 350ml BY SEABIZ",
+          "displayCategory": "PERSONAL CARE",
+          "image": "/products/personal-care/clear-active-care-anti-dandruff-shampoo-350ml.jpg",
+          "exists": true,
+          "size": 34691,
+          "sourceUrl": "https://seabiz.sg/product/clear-active-care-anti-dandruff-shampoo-350ml/"
+        }
+      ]
+    },
+    {
+      "category": "SNACKS & BISCUITS",
+      "count": 28,
+      "items": [
+        {
+          "slug": "malika-madras-plain-papad-120g-pack",
+          "name": "MALIKA MADRAS PLAIN PAPAD 120g PACK BY SEABIZ",
+          "displayCategory": "SNACKS & BISCUITS",
+          "image": "/products/snacks-biscuits/malika-madras-plain-papad-120g-pack.jpg",
+          "exists": true,
+          "size": 64327,
+          "sourceUrl": "https://seabiz.sg/product/malika-madras-plain-papad-120g-pack/"
+        },
+        {
+          "slug": "lijjat-jeera-papad-200g-pack",
+          "name": "LIJJAT JEERA PAPAD 200g PACK BY SEABIZ",
+          "displayCategory": "SNACKS & BISCUITS",
+          "image": "/products/snacks-biscuits/lijjat-jeera-papad-200g-pack.jpg",
+          "exists": true,
+          "size": 100811,
+          "sourceUrl": "https://seabiz.sg/product/lijjat-jeera-papad-200g-pack/"
+        },
+        {
+          "slug": "lijjat-udad-papad-200g-pack",
+          "name": "LIJJAT UDAD PAPAD 200g PACK BY SEABIZ",
+          "displayCategory": "SNACKS & BISCUITS",
+          "image": "/products/snacks-biscuits/lijjat-udad-papad-200g-pack.jpg",
+          "exists": true,
+          "size": 47985,
+          "sourceUrl": "https://seabiz.sg/product/lijjat-udad-papad-200g-pack/"
+        },
+        {
+          "slug": "britannia-marie-gold-biscuit-150g-pack",
+          "name": "BRITANNIA MARIE GOLD BISCUIT 150g PACK BY SEABIZ",
+          "displayCategory": "SNACKS & BISCUITS",
+          "image": "/products/snacks-biscuits/britannia-marie-gold-biscuit-150g-pack.jpg",
+          "exists": true,
+          "size": 46783,
+          "sourceUrl": "https://seabiz.sg/product/britannia-marie-gold-biscuit-150g-pack/"
+        },
+        {
+          "slug": "britannia-good-day-cashew-biscuit-75g-pack",
+          "name": "BRITANNIA GOOD DAY CASHEW BISCUIT 75g PACK BY SEABIZ",
+          "displayCategory": "SNACKS & BISCUITS",
+          "image": "/products/snacks-biscuits/britannia-good-day-cashew-biscuit-75g-pack.jpg",
+          "exists": true,
+          "size": 58581,
+          "sourceUrl": "https://seabiz.sg/product/britannia-good-day-cashew-biscuit-75g-pack/"
+        }
+      ]
+    },
+    {
+      "category": "SWEETS & CHOCOLATE",
+      "count": 16,
+      "items": [
+        {
+          "slug": "parle-hide-seek-biscuit-82-5-pack",
+          "name": "PARLE HIDE &#038; SEEK CHOCOLATE BISCUIT 82.5 BY SEABIZ",
+          "displayCategory": "SWEETS & CHOCOLATE",
+          "image": "/products/sweets-chocolate/parle-hide-seek-biscuit-82-5-pack.jpg",
+          "exists": true,
+          "size": 27656,
+          "sourceUrl": "https://seabiz.sg/product/parle-hide-seek-biscuit-82-5-pack/"
+        },
+        {
+          "slug": "bounty-coconut-filled-chocolate-bar-57g",
+          "name": "BOUNTY COCONUT FILLED CHOCOLATE BAR 57g BY SEABIZ",
+          "displayCategory": "SWEETS & CHOCOLATE",
+          "image": "/products/dairy/bounty-coconut-filled-chocolate-bar-57g.jpg",
+          "exists": true,
+          "size": 27797,
+          "sourceUrl": "https://seabiz.sg/product/bounty-coconut-filled-chocolate-bar-57g/"
+        },
+        {
+          "slug": "twix-chocolate-bar-50g",
+          "name": "TWIX CHOCOLATE BAR 50g BY SEABIZ",
+          "displayCategory": "SWEETS & CHOCOLATE",
+          "image": "/products/beverages/twix-chocolate-bar-50g.jpg",
+          "exists": true,
+          "size": 38065,
+          "sourceUrl": "https://seabiz.sg/product/twix-chocolate-bar-50g/"
+        },
+        {
+          "slug": "kit-kat-4f-41-5-gm",
+          "name": "NESTLE KITKAT 4 FINGER WAFER BAR 41.5g BY SEABIZ",
+          "displayCategory": "SWEETS & CHOCOLATE",
+          "image": "/products/sweets-chocolate/kit-kat-4f-41-5-gm.jpg",
+          "exists": true,
+          "size": 80475,
+          "sourceUrl": "https://seabiz.sg/product/kit-kat-4f-41-5-gm/"
+        },
+        {
+          "slug": "cadbury-dairy-milk-fruit-nut-165-gm",
+          "name": "CADBURY DAIRY MILK FRUIT &#038; NUT 165g PACK BY SEABIZ",
+          "displayCategory": "SWEETS & CHOCOLATE",
+          "image": "/products/dairy/cadbury-dairy-milk-fruit-nut-165-gm.jpg",
+          "exists": true,
+          "size": 35558,
+          "sourceUrl": "https://seabiz.sg/product/cadbury-dairy-milk-fruit-nut-165-gm/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+export const company = {
+  name: "SEABIZ",
+  fullName: "Seabiz Trading Private Limited",
+  tagline: "Shaking Hands! Connecting Worlds!",
+  established: "2012",
+  headquarters: "Singapore",
+  address: "1 Tuas Bay Close 03-03 Liner, Singapore 636997",
+  market: "Global — Ship Chandling, Wholesale & Retail",
+  productCategories: "Beverages, Dairy, Sweets & Chocolate, Snacks & Biscuits, Grocery, Masala & Spices, Personal Care",
+  description: "Seabiz Trading Private Limited is a leading company in supply of provisions to Ship Chandling Companies as well as Wholesale and Retail industries. Established in 2012 to meet the region's increasing demands in importation and local distribution of food and non-food consumer products.",
+  descriptionLong: "With our global sourcing network, we provide provision supplies to all types of Retail and Restaurant Industries. We offer an extensive range of fresh, frozen and dry provisions. By sourcing products from all over the world, we ensure the correct balance of price and quality. Freshness, reliability and food safety are the key priorities and we distribute all our products, both locally sourced and imported goods, from our own warehouses or through our sourced partners.",
+  services: [
+    "Global Sourcing",
+    "Ship Chandling Supply",
+    "Wholesale & Retail Supply",
+    "Restaurant Supply",
+    "Import & Export",
+    "Distribution",
+  ],
+  contact: {
+    email: "export@seabiz.sg",
+    phone1: "+65 63529645",
+    phone2: "+65 63529646",
+    address: "1 Tuas Bay Close 03-03 Liner, Singapore 636997",
+    website: "https://seabiz.sg",
+  },
+};

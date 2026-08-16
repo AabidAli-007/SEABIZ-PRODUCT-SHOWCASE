@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary-dark: #050505;
+  --color-primary: #0B0B10;
+  --color-surface: #12121A;
+  --color-text-primary: #F7F3E8;
+  --color-text-secondary: #A5A0AA;
+  --color-magenta: #D41469;
+  --color-purple: #7C3AED;
+  --color-orange: #FF4D1F;
+  --color-pink: #E7B8FF;
+  --color-highlight: #F4E7D0;
+
+  --font-heading: var(--font-display);
+  --font-body: var(--font-inter);
+  --font-accent: var(--font-display);
+}
+
+/* Display and accent utility classes */
+.h-display { font-family: var(--font-display); }
+.h-accent { font-family: var(--font-accent); }
+
+/* Doodle helper */
+.doodle-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: normal;
+  /* Slightly increased opacity for better visibility while remaining subtle */
+  opacity: 0.09;
+}
+
+/* 3D helpers */
+.perspective-1200 { perspective: 1200px; }
+.preserve-3d { transform-style: preserve-3d; }
+
+/* Marquee small improvement */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee { animation: none !important; }
+}
+
+
+body {
+  background: var(--color-primary-dark);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Reduce doodle opacity on small devices */
+@media (max-width: 768px) {
+  .doodle-layer { opacity: 0.04 !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* disable motion heavy parts */
+  .doodle-layer { transition: none !important; }
+  svg { animation: none !important; }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: 0.02em;
+}
+
+/* Hide scrollbar for category filter on mobile */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Dark mode text selection */
+::selection {
+  background-color: var(--color-magenta);
+  color: #fff;
+}

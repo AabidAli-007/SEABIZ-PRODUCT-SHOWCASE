@@ -1,4 +1,35 @@
-export const products = [
+export interface Product {
+  id: string;
+  slug: string;
+  name: string;
+  brand: string;
+  category: string;
+  subcategory: string;
+  description: string;
+  shortDescription: string;
+  productCode: string;
+  packSize: string;
+  unit: string;
+  origin: string;
+  availability: string;
+  image: string;
+  gallery: string[];
+  features: string[];
+  specifications: Record<string, string>;
+  relatedProducts: string[];
+  seoTitle?: string;
+  seoDescription?: string;
+  featured?: boolean;
+  sourceUrl?: string;
+  sourceCategory?: string;
+  sourceImage?: string;
+  displayCategory?: string;
+  ingredients?: string;
+  howToUse?: string;
+  nutrition?: Record<string, string> | null;
+}
+
+export const products: Product[] = [
   {
     "id": "malika-madras-plain-papad-120g-pack",
     "slug": "malika-madras-plain-papad-120g-pack",
@@ -5244,6 +5275,6 @@ export const products = [
   }
 ];
 
-export function getAllSlugs(){ return products.map(p => p.slug); }
-export function getProductBySlug(slug){ return products.find(p => p.slug === slug); }
+export function getAllSlugs(): string[] { return products.map((p) => p.slug); }
+export function getProductBySlug(slug: string): Product | undefined { return products.find((p) => p.slug === slug); }
 export default products;

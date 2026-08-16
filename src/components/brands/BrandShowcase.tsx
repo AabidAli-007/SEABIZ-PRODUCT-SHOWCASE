@@ -21,20 +21,6 @@ const BRANDS = [
   "NUTELLA",
 ];
 
-const sizeMap: Record<string, string> = {
-  JACOBS: "lg",
-  NESCAFÉ: "lg",
-  NIDO: "lg",
-  NUTELLA: "lg",
-  MARS: "md",
-  "QUALITY STREET": "md",
-  KITKAT: "md",
-  NESQUIK: "md",
-  LIPTON: "md",
-  MILO: "sm",
-  NIVEA: "sm",
-  "COFFEE-MATE": "sm",
-};
 
 export default function BrandShowcase() {
   const brands = getBrandList(BRANDS);

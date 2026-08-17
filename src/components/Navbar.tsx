@@ -6,6 +6,7 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence, useAnimation } from "framer-motion";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
+import { MagneticButton } from "@/components/MagneticButton";
 
 function NavLogo() {
   const controls = useAnimation();
@@ -88,16 +89,18 @@ export function Navbar() {
                 <span className="absolute -bottom-2 left-0 w-0 h-[1px] bg-[#D4AF37] transition-all group-hover:w-full" />
               </Link>
             ))}
-            <Link
-              href="/products"
-              className="px-6 py-2.5 text-sm font-bold transition-all ml-4 hover:opacity-90"
-              style={{
-                background: "#D4AF37",
-                color: "#050505",
-              }}
-            >
-              VIEW PRODUCTS
-            </Link>
+            <MagneticButton className="ml-4">
+              <Link
+                href="/products"
+                className="px-6 py-2.5 text-sm font-bold transition-all hover:opacity-90"
+                style={{
+                  background: "#D4AF37",
+                  color: "#050505",
+                }}
+              >
+                VIEW PRODUCTS
+              </Link>
+            </MagneticButton>
           </nav>
 
           {/* Mobile Menu Toggle */}

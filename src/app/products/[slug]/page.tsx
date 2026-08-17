@@ -1,10 +1,11 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowLeft, Package, Globe, CheckCircle } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ProductCard } from "@/components/ProductCard";
+import { ProductImageStage } from "@/components/ProductImageStage";
+import { MagneticButton } from "@/components/MagneticButton";
 import { getProductBySlug, getRelatedProducts, getAllSlugs } from "@/lib/product-utils";
 
 export async function generateStaticParams() {
@@ -64,22 +65,25 @@ export default async function ProductDetailPage({
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 mb-32">
           
           {/* Left: Image (45-50% width via grid) */}
-          <div className="relative aspect-[3/4] w-full bg-[var(--color-surface)] border border-white/5 overflow-hidden group">
-            <Image 
+          <div className="relative w-full bg-[var(--color-surface)] border border-white/5 overflow-hidden">
+            <ProductImageStage
               src={product.image}
               alt={product.name}
-              fill
-              className="object-cover saturate-50 group-hover:saturate-100 transition-all duration-700 hover:scale-105"
               priority
+              className="aspect-[3/4]"
+              sizes="(max-width: 1024px) 100vw, 50vw"
             />
+
             {/* Dark overlay at bottom for contrast */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-primary-dark)]/80 via-transparent to-transparent opacity-60" />
-            
-            <div className="absolute bottom-6 left-6">
-               <span className="font-heading text-6xl text-white/20 select-none">
-                 {product.productCode}
-               </span>
-            </div>
+            <div className="absolute inset-0 z-20 bg-gradient-to-t from-[var(--color-primary-dark)]/80 via-transparent to-transparent opacity-60 pointer-events-none" />
+
+            {product.productCode && (
+              <div className="absolute bottom-6 left-6 z-20">
+                <span className="font-heading text-6xl text-white/20 select-none">
+                  {product.productCode}
+                </span>
+              </div>
+            )}
           </div>
 
           {/* Right: Content */}
@@ -135,13 +139,15 @@ export default async function ProductDetailPage({
               </div>
             </div>
 
-            <a
-              href={`mailto:contact@seabiz.com?subject=Enquiry regarding ${product.productCode} - ${product.name}`}
-              className="mt-auto group relative inline-flex items-center justify-center px-12 py-6 font-heading tracking-widest text-2xl text-[var(--color-primary-dark)] bg-white overflow-hidden text-center w-full"
-            >
-              <span className="relative z-10 group-hover:text-white transition-colors duration-300">ENQUIRE ABOUT THIS PRODUCT</span>
-              <div className="absolute inset-0 h-full w-0 bg-[var(--color-magenta)] transition-all duration-300 ease-out group-hover:w-full z-0 opacity-90"></div>
-            </a>
+            <MagneticButton className="mt-auto w-full">
+              <a
+                href={`mailto:contact@seabiz.com?subject=Enquiry regarding ${product.productCode} - ${product.name}`}
+                className="group relative inline-flex items-center justify-center px-12 py-6 font-heading tracking-widest text-2xl text-[var(--color-primary-dark)] bg-white overflow-hidden text-center w-full"
+              >
+                <span className="relative z-10 group-hover:text-white transition-colors duration-300">ENQUIRE ABOUT THIS PRODUCT</span>
+                <div className="absolute inset-0 h-full w-0 bg-[var(--color-magenta)] transition-all duration-300 ease-out group-hover:w-full z-0 opacity-90"></div>
+              </a>
+            </MagneticButton>
           </div>
         </div>
 

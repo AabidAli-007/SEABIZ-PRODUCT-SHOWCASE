@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect } from "react";
 import { company } from "@/data/company";
+import { MagneticButton } from "@/components/MagneticButton";
 
 function AnimatedLogo() {
   const controls = useAnimation();
@@ -206,16 +207,18 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.8, ease: "easeOut" }}
             className="flex flex-col sm:flex-row gap-4"
           >
-            <Link
-              href="/products"
-              className="group relative inline-flex items-center justify-center px-10 py-5 font-heading tracking-[0.15em] text-xl text-[#050505] overflow-hidden transition-all"
-              style={{ background: "#D4AF37" }}
-            >
-              <span className="relative z-10 group-hover:text-white transition-colors duration-300">
-                EXPLORE CATALOGUE
-              </span>
-              <div className="absolute inset-0 h-full w-0 bg-[var(--color-magenta)] transition-all duration-300 ease-out group-hover:w-full z-0" />
-            </Link>
+            <MagneticButton>
+              <Link
+                href="/products"
+                className="group relative inline-flex items-center justify-center px-10 py-5 font-heading tracking-[0.15em] text-xl text-[#050505] overflow-hidden transition-all"
+                style={{ background: "#D4AF37" }}
+              >
+                <span className="relative z-10 group-hover:text-white transition-colors duration-300">
+                  EXPLORE CATALOGUE
+                </span>
+                <div className="absolute inset-0 h-full w-0 bg-[var(--color-magenta)] transition-all duration-300 ease-out group-hover:w-full z-0" />
+              </Link>
+            </MagneticButton>
             <Link
               href="/#contact"
               className="inline-flex items-center justify-center px-10 py-5 font-heading tracking-[0.15em] text-xl border border-white/20 text-[var(--color-text-primary)] hover:border-[var(--color-magenta)] hover:text-[var(--color-magenta)] transition-all"

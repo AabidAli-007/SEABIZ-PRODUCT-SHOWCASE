@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { CategorySection } from "@/components/CategorySection";
 import BrandShowcase from "@/components/brands/BrandShowcase";
 import { Footer } from "@/components/Footer";
+import { MagneticButton } from "@/components/MagneticButton";
 import { company } from "@/data/company";
 
 export default function Home() {
@@ -90,13 +91,15 @@ export default function Home() {
                <p className="font-medium text-lg">{company.contact.address}</p>
              </div>
           </div>
-          <a
-            href={`mailto:${company.contact.email}`}
-            className="group relative inline-flex items-center justify-center px-12 py-6 font-heading tracking-widest text-2xl text-[var(--color-primary-dark)] bg-white overflow-hidden"
-          >
-            <span className="relative z-10 group-hover:text-white transition-colors duration-300">CONTACT SEABIZ</span>
-            <div className="absolute inset-0 h-full w-0 bg-[var(--color-magenta)] transition-all duration-300 ease-out group-hover:w-full z-0"></div>
-          </a>
+          <MagneticButton>
+            <a
+              href={`mailto:${company.contact.email}`}
+              className="group relative inline-flex items-center justify-center px-12 py-6 font-heading tracking-widest text-2xl text-[var(--color-primary-dark)] bg-white overflow-hidden"
+            >
+              <span className="relative z-10 group-hover:text-white transition-colors duration-300">CONTACT SEABIZ</span>
+              <div className="absolute inset-0 h-full w-0 bg-[var(--color-magenta)] transition-all duration-300 ease-out group-hover:w-full z-0"></div>
+            </a>
+          </MagneticButton>
         </div>
       </section>
 

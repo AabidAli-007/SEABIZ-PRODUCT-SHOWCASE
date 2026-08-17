@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import type { Product } from "@/data/products";
+import { ProductImageStage } from "./ProductImageStage";
 
 interface ProductCardProps {
   product: Product;
@@ -13,7 +13,10 @@ interface ProductCardProps {
 export function ProductCard({ product }: ProductCardProps) {
   return (
     <motion.div
-      whileHover={{ y: -8, scale: 1.025 }}
+      initial={{ opacity: 0, y: 40 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      whileHover={{ y: -8 }}
       whileTap={{ scale: 0.97 }}
       transition={{ type: "spring", stiffness: 300, damping: 22 }}
       className="group relative h-full"
@@ -23,26 +26,14 @@ export function ProductCard({ product }: ProductCardProps) {
         className="block relative h-full bg-[var(--color-surface)] border border-white/5 hover:border-[#D4AF37]/40 transition-colors duration-500 overflow-hidden"
       >
         {/* Image Container */}
-        <div className="relative aspect-[4/5] w-full overflow-hidden bg-[var(--color-primary)]">
-          <motion.div
-            className="absolute inset-0"
-            whileHover={{ scale: 1.07 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
-          >
-            <Image
-              src={product.image}
-              alt={product.name}
-              fill
-              className="object-cover saturate-50 group-hover:saturate-100 transition-all duration-700"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-            />
-          </motion.div>
+        <div className="relative w-full overflow-hidden bg-[var(--color-primary)]">
+          <ProductImageStage src={product.image} alt={product.name} className="aspect-[4/5]" />
 
           {/* Gradient overlay */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-primary-dark)]/60 via-transparent to-transparent" />
+          <div className="absolute inset-0 z-20 bg-gradient-to-t from-[var(--color-primary-dark)]/60 via-transparent to-transparent pointer-events-none" />
 
           {/* Category Label */}
-          <div className="absolute top-4 left-4 bg-[var(--color-primary-dark)]/80 backdrop-blur-sm text-[#D4AF37] text-xs font-bold px-3 py-1.5 uppercase tracking-[0.2em]">
+          <div className="absolute top-4 left-4 z-20 bg-[var(--color-primary-dark)]/80 backdrop-blur-sm text-[#D4AF37] text-xs font-bold px-3 py-1.5 uppercase tracking-[0.2em]">
             {product.displayCategory || product.category}
           </div>
         </div>

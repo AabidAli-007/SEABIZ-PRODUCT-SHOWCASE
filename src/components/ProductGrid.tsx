@@ -96,14 +96,14 @@ export function ProductGrid({ products, categories }: ProductGridProps) {
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
         >
           <AnimatePresence mode="popLayout">
-            {filteredProducts.map((product) => (
+            {filteredProducts.map((product, index) => (
               <motion.div
                 key={product.id}
                 layout
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.9 }}
-                transition={{ duration: 0.5, type: "spring", bounce: 0 }}
+                transition={{ duration: 0.5, type: "spring", bounce: 0, delay: Math.min(index % 8, 8) * 0.05 }}
               >
                 <ProductCard product={product} />
               </motion.div>

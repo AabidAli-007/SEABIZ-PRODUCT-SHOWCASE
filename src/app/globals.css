@@ -27,8 +27,9 @@
   inset: 0;
   pointer-events: none;
   mix-blend-mode: normal;
-  /* Slightly increased opacity for better visibility while remaining subtle */
-  opacity: 0.09;
+  /* Tuned so the hand-drawn marketing doodles read as a subtle texture
+     rather than disappearing entirely against the dark background. */
+  opacity: 0.55;
 }
 
 /* 3D helpers */

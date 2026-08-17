@@ -1,11 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import type { Product } from "@/data/products";
-import { useState, useEffect } from "react";
-import type { MouseEvent } from "react";
+import { ProductImageStage } from "./ProductImageStage";
 
 interface FeaturedProps {
   products: Product[];
@@ -82,78 +80,17 @@ export function FeaturedProducts({ products }: FeaturedProps) {
 }
 
 function FeaturedCard({ product, index }: { product: Product; index: number }) {
-  // Desktop-only 3D tilt: use mouse position to create subtle rotateX/rotateY
-  const [transform, setTransform] = useState('');
-  const [isHoverSupported, setIsHoverSupported] = useState(() => {
-    try {
-      return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-    } catch {
-      return false;
-    }
-  });
-
-  useEffect(() => {
-    // keep the state in sync if environment changes (rare)
-    try {
-      if (typeof window !== 'undefined' && window.matchMedia) {
-        const q = window.matchMedia('(hover: hover) and (pointer: fine)');
-        const handler = () => setIsHoverSupported(q.matches);
-        type LegacyMediaQueryList = MediaQueryList & { addListener?: (listener: (this: MediaQueryList, ev: MediaQueryListEvent) => void) => void; removeListener?: (listener: (this: MediaQueryList, ev: MediaQueryListEvent) => void) => void; };
-        const legacy = q as LegacyMediaQueryList;
-        if (q.addEventListener) {
-          q.addEventListener('change', handler);
-        } else if (legacy.addListener) {
-          // older browsers
-          legacy.addListener(handler);
-        }
-        return () => {
-          if (q.removeEventListener) {
-            q.removeEventListener('change', handler);
-          } else if (legacy.removeListener) {
-            legacy.removeListener(handler);
-          }
-        };
-      }
-    } catch {
-      // ignore
-    }
-  }, []);
-
-  const onMove = (e: MouseEvent<HTMLDivElement>) => {
-    if (!isHoverSupported) return;
-    const el = e.currentTarget as HTMLElement;
-    const rect = el.getBoundingClientRect();
-    const cx = rect.left + rect.width / 2;
-    const cy = rect.top + rect.height / 2;
-    const dx = e.clientX - cx;
-    const dy = e.clientY - cy;
-    const px = (dx / rect.width) * 20; // scale down
-    const py = (dy / rect.height) * 20;
-    const rx = -py;
-    const ry = px;
-    setTransform(`perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) scale(1.02)`);
-  };
-
-  const onLeave = () => setTransform('perspective(900px) rotateX(0deg) rotateY(0deg) scale(1)');
-
   return (
     <div
-      className="relative bg-[var(--color-surface)] border border-white/5 p-6 h-full flex flex-col justify-center items-center overflow-hidden"
-      onMouseMove={onMove}
-      onMouseLeave={onLeave}
-      style={{ transform }}
+      className="relative bg-[var(--color-surface)] border border-white/5 p-6 h-full flex flex-col justify-center items-center overflow-hidden hover:border-[#D4AF37]/40 transition-colors duration-500"
       role="group"
     >
-      <div className="relative w-full" style={{ paddingTop: '100%' }}>
-        <Image
-          src={product.image || '/products/other/default.jpg'}
-          alt={product.name}
-          fill
-          className="object-contain transition-transform duration-300 group-hover:scale-105"
-          sizes="(max-width: 768px) 100vw, 33vw"
-          priority={index < 6}
-        />
-      </div>
+      <ProductImageStage
+        src={product.image || "/products/other/default.jpg"}
+        alt={product.name}
+        priority={index < 6}
+        sizes="(max-width: 768px) 100vw, 33vw"
+      />
 
       <div className="mt-6 text-center">
         <div className="text-xs text-[var(--color-text-secondary)] uppercase tracking-[0.2em] mb-2">{product.brand}</div>

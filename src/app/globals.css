@@ -21,25 +21,34 @@
 .h-display { font-family: var(--font-display); }
 .h-accent { font-family: var(--font-accent); }
 
-/* Doodle helper */
+/* 3D helpers */
+.perspective-1200 { perspective: 1200px; }
+.preserve-3d { transform-style: preserve-3d; }
+
+/* Radial gradient backgrounds */
+.bg-radial-gradient {
+  background: radial-gradient(circle, var(--tw-gradient-stops));
+}
+
+/* Premium product image stage backgrounds */
+.product-image-stage {
+  background: radial-gradient(circle at center, #0A0A0F, #050505, #000000);
+  position: relative;
+}
+
+/* Doodle layer with smooth parallax */
 .doodle-layer {
   position: absolute;
   inset: 0;
   pointer-events: none;
   mix-blend-mode: normal;
-  /* Slightly increased opacity for better visibility while remaining subtle */
   opacity: 0.09;
 }
-
-/* 3D helpers */
-.perspective-1200 { perspective: 1200px; }
-.preserve-3d { transform-style: preserve-3d; }
 
 /* Marquee small improvement */
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee { animation: none !important; }
 }
-
 
 body {
   background: var(--color-primary-dark);
@@ -49,15 +58,21 @@ body {
   min-height: 100vh;
 }
 
-/* Reduce doodle opacity on small devices */
+/* Reduce doodle opacity and disable parallax on small devices */
 @media (max-width: 768px) {
-  .doodle-layer { opacity: 0.04 !important; }
+  .doodle-layer { 
+    opacity: 0.04 !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   /* disable motion heavy parts */
-  .doodle-layer { transition: none !important; }
+  .doodle-layer { 
+    transition: none !important;
+    animation: none !important;
+  }
   svg { animation: none !important; }
+  [style*="transform-origin"] { transform: none !important; }
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -79,3 +94,16 @@ h1, h2, h3, h4, h5, h6 {
   background-color: var(--color-magenta);
   color: #fff;
 }
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* GPU acceleration for smooth animations */
+.gpu-accelerated {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+

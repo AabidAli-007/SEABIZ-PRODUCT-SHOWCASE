@@ -1,0 +1,1217 @@
+{
+  "summary": {
+    "total": 151,
+    "good": 151,
+    "missing": 0
+  },
+  "details": [
+    {
+      "product": "MALIKA MADRAS PLAIN PAPAD 120g PACK BY SEABIZ",
+      "slug": "malika-madras-plain-papad-120g-pack",
+      "imagePath": "/products/snacks-biscuits/malika-madras-plain-papad-120g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Malika-Madras-Plain-Papad-120g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "LIJJAT JEERA PAPAD 200g PACK BY SEABIZ",
+      "slug": "lijjat-jeera-papad-200g-pack",
+      "imagePath": "/products/snacks-biscuits/lijjat-jeera-papad-200g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Lijjat-Jeera-Papad-200g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "LIJJAT UDAD PAPAD 200g PACK BY SEABIZ",
+      "slug": "lijjat-udad-papad-200g-pack",
+      "imagePath": "/products/snacks-biscuits/lijjat-udad-papad-200g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Lijjat-Udad-Papad-200g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "INDIA GATE ROZANA BASMATI RICE 5kg BAG BY SEABIZ",
+      "slug": "india-gate-rozana-basmati-rice-5kg-bag",
+      "imagePath": "/products/grocery/india-gate-rozana-basmati-rice-5kg-bag.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/India-Gate-Basmati-Rice-Rozana-5kg-Bag-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "INDIA GATE DUBAR BASMATI RICE 5kg BAG BY SEABIZ",
+      "slug": "india-gate-dubar-basmati-rice-5kg-bag",
+      "imagePath": "/products/grocery/india-gate-dubar-basmati-rice-5kg-bag.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/India-Gate-Dubar-Basmati-Rice-5kg-Bag-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PARLE HIDE &#038; SEEK CHOCOLATE BISCUIT 82.5 BY SEABIZ",
+      "slug": "parle-hide-seek-biscuit-82-5-pack",
+      "imagePath": "/products/sweets-chocolate/parle-hide-seek-biscuit-82-5-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Parle-Hide-Seek-Biscuit-82.5g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BRITANNIA MARIE GOLD BISCUIT 150g PACK BY SEABIZ",
+      "slug": "britannia-marie-gold-biscuit-150g-pack",
+      "imagePath": "/products/snacks-biscuits/britannia-marie-gold-biscuit-150g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Britannia-Marie-Gold-Biscuit-150g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BRITANNIA GOOD DAY CASHEW BISCUIT 75g PACK BY SEABIZ",
+      "slug": "britannia-good-day-cashew-biscuit-75g-pack",
+      "imagePath": "/products/snacks-biscuits/britannia-good-day-cashew-biscuit-75g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Britannia-Good-Day-Cashew-Cookies-75g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BRITANNIA BOURBON CHOCO CREAM BISCUIT 97g BY SEABIZ",
+      "slug": "britannia-bourbon-the-original-choco-cream-biscuit-97g-pack",
+      "imagePath": "/products/snacks-biscuits/britannia-bourbon-the-original-choco-cream-biscuit-97g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Britannia-Bourbon-Chocolate-Cream-Biscuits-97g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BRITANNIA 50-50 BISCUIT 62g SWEET AND SALTY BY SEABIZ",
+      "slug": "britannia-50-50-biscuit-62g-sweet-and-salty-pack",
+      "imagePath": "/products/snacks-biscuits/britannia-50-50-biscuit-62g-sweet-and-salty-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Britannia-50-50-Crackers-Biscuit-62g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PARLE-G ORIGINAL GLUCOSE BISCUIT 188g BY SEABIZ",
+      "slug": "parle-g-original-glucose-biscuits-188gms",
+      "imagePath": "/products/snacks-biscuits/parle-g-original-glucose-biscuits-188gms.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/08/Parle-G-188gms.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BOUNTY COCONUT FILLED CHOCOLATE BAR 57g BY SEABIZ",
+      "slug": "bounty-coconut-filled-chocolate-bar-57g",
+      "imagePath": "/products/sweets-chocolate/bounty-coconut-filled-chocolate-bar-57g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/BOUNTY-57-GM.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "TWIX CHOCOLATE BAR 50g BY SEABIZ",
+      "slug": "twix-chocolate-bar-50g",
+      "imagePath": "/products/sweets-chocolate/twix-chocolate-bar-50g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/TWIX-TWIN-50-gms1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NESTLE KITKAT 4 FINGER WAFER BAR 41.5g BY SEABIZ",
+      "slug": "kit-kat-4f-41-5-gm",
+      "imagePath": "/products/sweets-chocolate/kit-kat-4f-41-5-gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/NESTLE-KITKAT-4-FINGER-WAFER-BAR-41.5g-IMAGE-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "CADBURY DAIRY MILK FRUIT &#038; NUT 165g PACK BY SEABIZ",
+      "slug": "cadbury-dairy-milk-fruit-nut-165-gm",
+      "imagePath": "/products/sweets-chocolate/cadbury-dairy-milk-fruit-nut-165-gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/DAIRY-MILK-FRUIT-NUT-165-GM.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MARS CHOCOLATE BAR 51g BY SEABIZ",
+      "slug": "mars-chocolate-bar-51gm",
+      "imagePath": "/products/sweets-chocolate/mars-chocolate-bar-51gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/MARS-51-GM1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "QUALITY STREET CHOCOLATES TIN 480g BY SEABIZ",
+      "slug": "quality-street-assorted-chocolates-tin-450-gm",
+      "imagePath": "/products/sweets-chocolate/quality-street-assorted-chocolates-tin-450-gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Quality-Street1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "REXONA SHOWER FRESH UNDER ARM ROLL ON 50ml BY SEABIZ",
+      "slug": "rexona-shower-fresh-under-arm-roll-on-50ml",
+      "imagePath": "/products/personal-care/rexona-shower-fresh-under-arm-roll-on-50ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Rexona-Shower-Fresh-Underarm-Roll-On-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NIVEA MEN FRESH ACTIVE DEO ROLL ON 50ml BY SEABIZ",
+      "slug": "nivea-men-fresh-active-deo-roll-on-50ml",
+      "imagePath": "/products/personal-care/nivea-men-fresh-active-deo-roll-on-50ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Nivea-Men-Fresh-Active-Deo-Roll-On-50ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NIVEA FRESH ACTIVE DEODORANT 150ml BY SEABIZ",
+      "slug": "nivea-fresh-active-original-deodorant-for-men-150ml",
+      "imagePath": "/products/personal-care/nivea-fresh-active-original-deodorant-for-men-150ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Nivea-Fresh-Active-Original-Deodorant-for-Men-150ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BRUT ORIGINAL DEODORANT SPRAY 200ml BY SEABIZ",
+      "slug": "brut-original-deodorant-spray-for-men-200ml",
+      "imagePath": "/products/personal-care/brut-original-deodorant-spray-for-men-200ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Brut-Original-Deodorant-Spray-for-Men-200ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "AMUL GHEE PURE 1L TIN BY SEABIZ",
+      "slug": "amul-ghee-pure-1l-tin",
+      "imagePath": "/products/dairy/amul-ghee-pure-1l-tin.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Amul-Ghee-Pure-1L-Tin-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "TANG ORANGE DRINK POWDER 500g POUCH BY SEABIZ",
+      "slug": "tang-orange-instant-drink-mix-powder-pouch-500g",
+      "imagePath": "/products/beverages/tang-orange-instant-drink-mix-powder-pouch-500g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/TANG-Orange-Drink-Powder-500gm-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS ALOO BHUJIA 150g POUCH BY SEABIZ",
+      "slug": "haldirams-aloo-bhujia-150gm",
+      "imagePath": "/products/snacks-biscuits/haldirams-aloo-bhujia-150gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Aloo-Bhujia-150g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS BHEL PURI 150g POUCH BY SEABIZ",
+      "slug": "haldirams-bhel-puri-150gm",
+      "imagePath": "/products/snacks-biscuits/haldirams-bhel-puri-150gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Bhel-Puri-150g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR BOONDI PLAIN 150g POUCH BY SEABIZ",
+      "slug": "haldirams-nagpur-boondi-plain-150g",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-boondi-plain-150g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Boondi-150g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS KHATTA MEETHA 150g POUCH BY SEABIZ",
+      "slug": "haldirams-khatta-meetha-150g",
+      "imagePath": "/products/snacks-biscuits/haldirams-khatta-meetha-150g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Khatta-Meetha-150g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR MIXTURE 150g POUCH BY SEABIZ",
+      "slug": "haldirams-nagpur-mixture-150g",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-mixture-150g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Mixture-150g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS MOONG DAL 150g POUCH BY SEABIZ",
+      "slug": "haldirams-moong-dal-150g",
+      "imagePath": "/products/snacks-biscuits/haldirams-moong-dal-150g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Moong-Dal-150g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR MURUKKU 200g PACK BY SEABIZ",
+      "slug": "haldirams-nagpur-murukku-200g",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-murukku-200g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Murukku-200g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR NAVRATAN 150g PACK BY SEABIZ",
+      "slug": "haldirams-nagpur-navratan-150g",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-navratan-150g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Navratan-Mix-150g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR PANI PURI BOX 240g BY SEABIZ",
+      "slug": "haldirams-nagpur-pani-puri-box-240g",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-pani-puri-box-240g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Haldirams-Nagpur-Pani-Puri-240g-Box-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR TASTY NUTS 200g POUCH BY SEABIZ",
+      "slug": "haldirams-nagpur-tasty-nuts-200g-pouch",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-tasty-nuts-200g-pouch.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Haldirams-Nagpur-Tasty-Nuts-200g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR GULAB JAMUN 1KG TIN BY SEABIZ",
+      "slug": "haldirams-nagpur-gulab-jamun-1kg",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-gulab-jamun-1kg.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Gulab-Jamun-1kg-Tin-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS SOAN PAPDI 250g PACK BY SEABIZ",
+      "slug": "haldiram-soan-papdi-250gm",
+      "imagePath": "/products/snacks-biscuits/haldiram-soan-papdi-250gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Soan-Papdi-250g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST TEA MASALA 50g PACK BY SEABIZ",
+      "slug": "everest-tea-masala-50g-pack",
+      "imagePath": "/products/beverages/everest-tea-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Tea-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST TANDOORI CHICKEN MASALA 100g BY SEABIZ",
+      "slug": "everest-tandoori-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-tandoori-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Tandoori-Chicken-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST RAJMA MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-rajma-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-rajma-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Rajma-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST PAV BHAJI MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-pav-bhaji-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-pav-bhaji-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Pav-Bhaji-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST MEAT MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-meat-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-meat-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Meat-Masala-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST KASURI METHI 25g PACK BY SEABIZ",
+      "slug": "everest-kasuri-methi-25g-pack",
+      "imagePath": "/products/masala-spices/everest-kasuri-methi-25g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Kasuri-Methi-25-g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST JALJIRA POWDER 100g PACK BY SEABIZ",
+      "slug": "everest-jaljira-powder-100g-pack",
+      "imagePath": "/products/masala-spices/everest-jaljira-powder-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Jaljira-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST GARAM MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-garam-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-garam-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Garam-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST CHICKEN MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-chicken-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-chicken-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Chicken-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST CHAAT MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-chaat-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-chaat-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Chaat-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST CHANA OR CHHOLE MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-chana-chhole-masala-100gm-pack",
+      "imagePath": "/products/masala-spices/everest-chana-chhole-masala-100gm-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Chana-or-Chhole-Masala-100gm-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST DRY MANGO POWDER 100g PACK BY SEABIZ",
+      "slug": "everest-amchur-dry-mango-powder-100g-pack",
+      "imagePath": "/products/masala-spices/everest-amchur-dry-mango-powder-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Dry-Mango-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST CORIANDER POWDER 1kg PACK BY SEABIZ",
+      "slug": "everest-coriander-powder-1-kg-pack",
+      "imagePath": "/products/masala-spices/everest-coriander-powder-1-kg-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Coriander-Powder-1-kg-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST TURMERIC POWDER 1kg PACK BY SEABIZ",
+      "slug": "everest-turmeric-powder-1kg-pack",
+      "imagePath": "/products/masala-spices/everest-turmeric-powder-1kg-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Turmeric-Powder-1-kg-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST TIKHALAL CHILLI POWDER 1kg PACK BY SEABIZ",
+      "slug": "everest-tikhalal-chilli-powder-hot-red-1kg-pack",
+      "imagePath": "/products/masala-spices/everest-tikhalal-chilli-powder-hot-red-1kg-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Tikhalal-Chilli-Powder-Hot-Red-1kg-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "AMUL MASTI SPICED BUTTERMILK 1L PACK BY SEABIZ",
+      "slug": "amul-masri-spiced-buttermilk-1l-pack",
+      "imagePath": "/products/dairy/amul-masri-spiced-buttermilk-1l-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Amul-Masti-Spiced-Buttermilk-1L-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NESTLE NIDO FORTIFIED MILK POWDER 900g TIN BY SEABIZ",
+      "slug": "nestle-nido-fortified-milk-powder-900g-tin",
+      "imagePath": "/products/sweets-chocolate/nestle-nido-fortified-milk-powder-900g-tin.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Nestle-Nido-Fortified-Milk-Powder-900g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NESTLE NIDO FORTIFIED MILK POWDER 2.5kg TIN BY SEABIZ",
+      "slug": "nestle-nido-fortified-full-cream-milk-powder-2-5kg-tin",
+      "imagePath": "/products/sweets-chocolate/nestle-nido-fortified-full-cream-milk-powder-2-5kg-tin.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Nestle-Nido-Fortified-Full-Cream-Milk-Powder-2.5kg-Tin-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH T PLUS MASALA 35g PACK BY SEABIZ",
+      "slug": "mdh-t-plus-masala",
+      "imagePath": "/products/masala-spices/mdh-t-plus-masala.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Tea-Plus-Masala-35g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH TANDOORI CHICKEN MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-tandoori-chicken-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-tandoori-chicken-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Tandoori-Chicken-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH RAJMAH MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-rajmah-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-rajmah-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Mdh-Rajmah-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH PAV BHAJI MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-pav-bhaji-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-pav-bhaji-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Pav-Bhaji-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH PANI PURI MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-pani-puri-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-pani-puri-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Pani-Puri-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH MEAT MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-meat-masala-100g",
+      "imagePath": "/products/masala-spices/mdh-meat-masala-100g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Meat-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH MADRAS CURRY POWDER 100g PACK BY SEABIZ",
+      "slug": "mdh-madras-curry-powder-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-madras-curry-powder-100g-pack.png",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Madras-Curry-Powder-100g-Pack-Image-1.png",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH KITCHEN KING MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-kitchen-king-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-kitchen-king-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Mdh-Kitchen-King-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH PEACOCK KASOORI METHI 25g PACK BY SEABIZ",
+      "slug": "mdh-peacock-kasoori-methi-25g-pack",
+      "imagePath": "/products/masala-spices/mdh-peacock-kasoori-methi-25g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Peacock-Kasoori-Methi-25g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH KASHMIRI MIRCH 100g PACK BY SEABIZ",
+      "slug": "mdh-kashmiri-mirch-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-kashmiri-mirch-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Kashmiri-Mirch-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH GARAM MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-garam-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-garam-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Garam-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH FISH MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-fish-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-fish-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Fish-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH CHICKEN MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-chicken-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-chicken-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Chicken-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH CHUNKY CHAT MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-chat-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-chat-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Chunky-Chat-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH BIRYANI MASALA 50g PACK BY SEABIZ",
+      "slug": "mdh-biryani-masala-50g-pack",
+      "imagePath": "/products/masala-spices/mdh-biryani-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/MDH-Biryani-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH BUTTER CHICKEN MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-butter-chicken-masala-100g-pack",
+      "imagePath": "/products/dairy/mdh-butter-chicken-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/MDH-Butter-Chicken-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MAGGI CURRY FLAVOUR NOODLES 70g, 60pcs BY SEABIZ",
+      "slug": "maggi-curry-flavour-noodles-70g-pack",
+      "imagePath": "/products/grocery/maggi-curry-flavour-noodles-70g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Maggi-Curry-Flavour-Noodles-70g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA TOMATO PICKLE WITH GARLIC 300g JAR BY SEABIZ",
+      "slug": "priya-tomato-pickle-with-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-tomato-pickle-with-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Tomato-Pickle-with-Garlic-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA RED CHILLI PICKLE WITHOUT GARLIC 300g JAR BY SEABIZ",
+      "slug": "priya-red-chilli-pickle-without-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-red-chilli-pickle-without-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Red-Chilli-Pickle-without-Garlic-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA MIXED VEGETABLE PICKLE WITH GARLIC 300g JAR BY SEABIZ",
+      "slug": "priya-mixed-vegetable-pickle-with-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-mixed-vegetable-pickle-with-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Mixed-Vegetable-Pickle-with-Garlic-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA CUT MANGO PICKLE WITHOUT GARLIC 300g JAR BY SEABIZ",
+      "slug": "priya-cut-mango-pickle-without-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-cut-mango-pickle-without-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Cut-Mango-Pickle-without-Garlic-300g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA LIME PICKLE WITH GARLIC 300g JAR BY SEABIZ",
+      "slug": "priya-lime-pickle-with-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-lime-pickle-with-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Lime-Pickle-with-Garlic-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA GONGURA PICKLE WITH GARLIC 300g JAR BY SEABIZ",
+      "slug": "priya-gongura-pickle-with-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-gongura-pickle-with-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Gongura-Pickle-With-Garlic-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA GINGER PICKLE WITH GARLIC 300g JAR BY SEABIZ",
+      "slug": "priya-ginger-pickle-with-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-ginger-pickle-with-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Ginger-Pickle-With-Garlic-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA&#8217;S GARLIC PICKLE 300g JAR BY SEABIZ",
+      "slug": "priyas-garlic-pickle-300g-jar",
+      "imagePath": "/products/grocery/priyas-garlic-pickle-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/PRIYAS-GARLIC-PICKLE-300g-JAR-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA&#8217;S GARLIC PASTE 300g JAR BY SEABIZ",
+      "slug": "priyas-garlic-paste-300g-jar",
+      "imagePath": "/products/grocery/priyas-garlic-paste-300g-jar.png",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priyas-Garlic-Paste-300g-Jar-Image-1.png",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA&#8217;S GINGER-GARLIC PASTE 300g JAR BY SEABIZ",
+      "slug": "priyas-ginger-garlic-paste-300g-jar",
+      "imagePath": "/products/grocery/priyas-ginger-garlic-paste-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priyas-Ginger-Garlic-paste-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "GITS MEDU VADA BREAKFAST MIX 200g BY SEABIZ",
+      "slug": "gits-medu-vada-breakfast-mix-200g",
+      "imagePath": "/products/other/gits-medu-vada-breakfast-mix-200g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Gits-Medu-Vada-Breakfast-Mix-200g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "GITS JALEBI DESSERT MIX 100g WITH EASY MAKER BOTTLE BY SEABIZ",
+      "slug": "gits-jalebi-dessert-mix-100g-with-easy-maker-bottle",
+      "imagePath": "/products/other/gits-jalebi-dessert-mix-100g-with-easy-maker-bottle.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Gits-Jalebi-Dessert-Mix-100g-With-Easy-Maker-Bottle-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "GITS INSTANT RICE DOSA BREAKFAST MIX 200g BY SEABIZ",
+      "slug": "gits-instant-rice-dosa-breakfast-mix-200g",
+      "imagePath": "/products/beverages/gits-instant-rice-dosa-breakfast-mix-200g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Gits-Instant-Rice-Dosa-Breakfast-Mix-200g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "CLEAR ACTIVE CARE ANTI-DANDRUFF SHAMPOO 350ml BY SEABIZ",
+      "slug": "clear-active-care-anti-dandruff-shampoo-350ml",
+      "imagePath": "/products/personal-care/clear-active-care-anti-dandruff-shampoo-350ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Clear-Complete-Active-Care-Anti-Dandruff-Shampoo-350ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN NIHARI MASALA 60g PACK BY SEABIZ",
+      "slug": "shan-nihari-masala-60g-pack",
+      "imagePath": "/products/masala-spices/shan-nihari-masala-60g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Nihari-Masala-60g-Pack-Image-1-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN KARAHI GOSHT MASALA 50g PACK BY SEABIZ",
+      "slug": "shan-karahi-gosht-masala-50g-pack",
+      "imagePath": "/products/masala-spices/shan-karahi-gosht-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Karahi-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN CHICKEN MASALA 50g PACK BY SEABIZ",
+      "slug": "shan-chicken-masala-50g-pack",
+      "imagePath": "/products/masala-spices/shan-chicken-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Chicken-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN ACHAR GOSHT 50g PACK BY SEABIZ",
+      "slug": "shan-achar-gosht-50g-pack",
+      "imagePath": "/products/other/shan-achar-gosht-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Achar-Gosht-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BROOKE BOND TAJ MAHAL TEA 100 BAGS PACK BY SEABIZ",
+      "slug": "brooke-bond-taj-mahal-tea-bags-100pcs-pack",
+      "imagePath": "/products/beverages/brooke-bond-taj-mahal-tea-bags-100pcs-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Brooke-Bond-Taj-Mahal-Tea-Bags-100pcs-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BROOKE BOND RED LABEL TEA 500g PACK BY SEABIZ",
+      "slug": "brooke-bond-red-label-tea-500g-pack",
+      "imagePath": "/products/beverages/brooke-bond-red-label-tea-500g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Brooke-Bond-Red-Label-Tea-Pack-500gm-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "LIPTON YELLOW LABEL TEA 100pcs PACK BY SEABIZ",
+      "slug": "lipton-yellow-label-tea-100pcs-pack",
+      "imagePath": "/products/beverages/lipton-yellow-label-tea-100pcs-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Lipton-Yellow-Label-Tea-100pcs-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NESCAFE GOLD GROUND COFFEE 190g JAR BY SEABIZ",
+      "slug": "nescafe-gold-ground-coffee-190g-jar",
+      "imagePath": "/products/beverages/nescafe-gold-ground-coffee-190g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Nescafe-Gold-Ground-Coffee-190g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "CADBURY BOURNVITA CHOCOLATE DRINK 500g JAR BY SEABIZ",
+      "slug": "cadbury-bournvita-chocolate-health-drink-500g-jar",
+      "imagePath": "/products/sweets-chocolate/cadbury-bournvita-chocolate-health-drink-500g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Cadbury-Bournvita-Chocolate-Health-Drink-500g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "VASELINE DEEP MOISTURE BODY LOTION 400ml BY SEABIZ",
+      "slug": "vaseline-deep-moisture-body-lotion-400-ml",
+      "imagePath": "/products/other/vaseline-deep-moisture-body-lotion-400-ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Vaseline-Intensive-Care-Deep-Moisture-Nourishing-Body-Lotion-400ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "GILLETE MACH3 SHAVING CARTRIDGE RAZOR BLADES 4PCS BY SEABIZ",
+      "slug": "gillete-mach3-shaving-cartridge-razor-blades-4-pcs",
+      "imagePath": "/products/other/gillete-mach3-shaving-cartridge-razor-blades-4-pcs.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Gillette-Mach3-Shaving-Cartridge-Razor-Blades-4-pcs-Images-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "DOVE DEEPLY NOURISHING SHOWER GEL 500ml BY SEABIZ",
+      "slug": "dove-deeply-nourishing-shower-gel-500ml",
+      "imagePath": "/products/other/dove-deeply-nourishing-shower-gel-500ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Dove-Deeply-Nourishing-Imported-Shower-Gel-500ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "DENIM ORIGINAL AFTER SHAVE LOTION 100ml BY SEABIZ",
+      "slug": "denim-original-after-shave-lotion-100ml",
+      "imagePath": "/products/other/denim-original-after-shave-lotion-100ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Denim-Original-After-Shave-Lotion-100ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "LISTERINE COOL MINT MOUTHWASH LIQUID 750ml BY SEABIZ",
+      "slug": "listerine-cool-mint-mouthwash-liquid-750ml",
+      "imagePath": "/products/other/listerine-cool-mint-mouthwash-liquid-750ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Listerine-Cool-Mint-Mouthwash-Liquid-750-ml-500ml250ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SENSODYNE REPAIR &#038; PROTECT TOOTHPASTE TWIN PACK 140g, BY SEABIZ",
+      "slug": "sensodyne-repair-and-protect-tooth-paste-140g",
+      "imagePath": "/products/grocery/sensodyne-repair-and-protect-tooth-paste-140g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Sensodyne-Toothpaste-Repair-Protect-Combo-pack-140g-70x2g-Image-1-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "DABUR HONEY 500g JAR BY SEABIZ",
+      "slug": "dabur-honey-500g-jar",
+      "imagePath": "/products/grocery/dabur-honey-500g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Dabur-Honey-500g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "CADBURY DAIRY MILK 165g MILK CHOCOLATE BY SEABIZ",
+      "slug": "cadbury-dairy-milk-milk-chocolate-165-gm",
+      "imagePath": "/products/sweets-chocolate/cadbury-dairy-milk-milk-chocolate-165-gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/CADBURY-DAIRY-MILK-MILK-CHOCOLATE-165-GM.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST KASHMIRILAL CHILLI POWDER 100g BY SEABIZ",
+      "slug": "everest-kashmiri-chilli-powder-100g-pack",
+      "imagePath": "/products/masala-spices/everest-kashmiri-chilli-powder-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Kashmirilal-Brilliant-Red-Chilli-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH AMCHUR OR DRY MANGO POWDER 100g BY SEABIZ",
+      "slug": "mdh-amchur-dry-mango-powder-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-amchur-dry-mango-powder-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/MDH-Amchur-or-Dry-Mango-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "ROYAL FAVOURITES DANISH BUTTER COOKIES 454G TIN BY SEABIZ",
+      "slug": "royal-favourites-danish-butter-cookies-454g-tin",
+      "imagePath": "/products/snacks-biscuits/royal-favourites-danish-butter-cookies-454g-tin.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Royal-Favourites-Danish-Luxury-Cookies-454g-Tin-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "TANG MANGO DRINK POWDER 500g POUCH BY SEABIZ",
+      "slug": "tang-mango-instant-drink-mix-powder-pouch-500g",
+      "imagePath": "/products/beverages/tang-mango-instant-drink-mix-powder-pouch-500g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/TANG-Mango-Drink-Powder-500gm-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "COLGATE STRONG TEETH TOOTH PASTE 200g BY SEABIZ",
+      "slug": "colgate-strong-teeth-tooth-paste-200g",
+      "imagePath": "/products/grocery/colgate-strong-teeth-tooth-paste-200g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Colgate-Strong-Teeth-Toothpaste-200g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "LISTERINE COOL MINT MOUTHWASH LIQUID 250ml BY SEABIZ",
+      "slug": "listerine-cool-mint-mouthwash-liquid-250ml",
+      "imagePath": "/products/other/listerine-cool-mint-mouthwash-liquid-250ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Listerine-Cool-Mint-Mouthwash-Liquid-250ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SNICKERS CHOCOLATE BAR 50g BY SEABIZ",
+      "slug": "snickers-bar-50-gm",
+      "imagePath": "/products/sweets-chocolate/snickers-bar-50-gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/SNICKERS-BAR-50-GM1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "REXONA SHOWER FRESH DEODORANT 200ml BY SEABIZ",
+      "slug": "rexona-shower-fresh-deodorant-200ml",
+      "imagePath": "/products/personal-care/rexona-shower-fresh-deodorant-200ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Rexona-Shower-Fresh-Antiperspirant-Deodorant-200ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN KORMA MASALA 50g PACK BY SEABIZ",
+      "slug": "shan-korma-masala-50g-pack",
+      "imagePath": "/products/masala-spices/shan-korma-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Korma-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH SABZI MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-sabzi-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-sabzi-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Sabzi-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "PRIYA GREEN CHILLI PICKLE WITHOUT GARLIC 300g BY SEABIZ",
+      "slug": "priya-green-chilli-pickle-without-garlic-300g-jar",
+      "imagePath": "/products/grocery/priya-green-chilli-pickle-without-garlic-300g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Priya-Green-Chilli-Pickle-without-Garlic-300g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN MEAT MASALA 100g PACK BY SEABIZ",
+      "slug": "shan-meat-masala-100g-pack",
+      "imagePath": "/products/masala-spices/shan-meat-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Meat-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MAGGI CHICKEN NOODLES 71g PACK of 60 BY SEABIZ",
+      "slug": "maggi-chicken-noodles-71g-pouch-pack",
+      "imagePath": "/products/grocery/maggi-chicken-noodles-71g-pouch-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Maggi-ChickenNoodles-71g-Pouch-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN TANDOORI MASALA 50g PACK BY SEABIZ",
+      "slug": "shan-tandoori-masala-50g-pack",
+      "imagePath": "/products/masala-spices/shan-tandoori-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Tandoori-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SAFA ORANGE DRINK POWDER 500g BY SEABIZ",
+      "slug": "safa-instant-drink-powder-pouch-orange-500g",
+      "imagePath": "/products/beverages/safa-instant-drink-powder-pouch-orange-500g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Safa-Instant-Drink-Powder-Orange-500g-Image.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR RASGULLA 1KG TIN BY SEABIZ",
+      "slug": "haldiram-nagpur-rasgulla-1kg",
+      "imagePath": "/products/snacks-biscuits/haldiram-nagpur-rasgulla-1kg.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Rasgulla-1kg-Tin-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH DEGGI MIRCH 100g PACK BY SEABIZ",
+      "slug": "mdh-deggi-mirch-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-deggi-mirch-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Deggi-Mirch-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "DOVE ORIGINAL DEODORANT FOR WOMEN 150ml BY SEABIZ",
+      "slug": "dove-original-deodorant-for-women-150ml",
+      "imagePath": "/products/personal-care/dove-original-deodorant-for-women-150ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Dove-Original-Deodorant-For-Women-150ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "GITS INSTANT RICE IDLI BREAKFAST MIX 200g BY SEABIZ",
+      "slug": "gits-instant-rice-idli-breakfast-mix-200g",
+      "imagePath": "/products/beverages/gits-instant-rice-idli-breakfast-mix-200g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Gits-Instant-Rice-Idli-Breakfast-Mix-200g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST KITCHEN KING MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-kitchen-king-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-kitchen-king-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Kitchen-King-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MDH CHANA OR CHOLE MASALA 100g PACK BY SEABIZ",
+      "slug": "mdh-chana-chole-masala-100g-pack",
+      "imagePath": "/products/masala-spices/mdh-chana-chole-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MDH-Chana-or-Chole-Masala-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR BHUJIA SEV 200g POUCH BY SEABIZ",
+      "slug": "haldirams-nagpur-bhujia-sev-200g",
+      "imagePath": "/products/snacks-biscuits/haldirams-nagpur-bhujia-sev-200g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Bhujia-Sev-200g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BRITANNIA GOOD DAY PISTA BADAM BISCUIT 75g BY SEABIZ",
+      "slug": "britannia-good-day-biscuit-pista-badam-75g-pack",
+      "imagePath": "/products/snacks-biscuits/britannia-good-day-biscuit-pista-badam-75g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Britannia-Good-Day-Pista-Badam-Biscuit-75g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "LAVAZZA QUALITA ROSSA GROUND COFFEE 250g BY SEABIZ",
+      "slug": "lavazza-qualita-rossa-ground-coffee-powder-250g-pack",
+      "imagePath": "/products/beverages/lavazza-qualita-rossa-ground-coffee-powder-250g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Lavazza-Qualita-Rossa-Ground-Coffee-250g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "GITS INSTANT GULAB JAMUN DESSERT MIX 200g BY SEABIZ",
+      "slug": "gits-instant-gulab-jamun-dessert-mix-200g",
+      "imagePath": "/products/beverages/gits-instant-gulab-jamun-dessert-mix-200g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Gits-Instant-Gulab-Jamun-Dessert-Mix-200g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN BIRYANI MASALA 50g PACK BY SEABIZ",
+      "slug": "shan-biryani-masala-50g-pack",
+      "imagePath": "/products/masala-spices/shan-biryani-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Biryani-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR ALL IN ONE 200g BY SEABIZ",
+      "slug": "haldirams-all-in-one-200gm-by-seabiz",
+      "imagePath": "/products/snacks-biscuits/haldirams-all-in-one-200gm-by-seabiz.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-All-in-One-200g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BROOKE BOND TAJ MAHAL TEA 500g PACK BY SEABIZ",
+      "slug": "brooke-bond-taj-mahal-tea-500g-pack",
+      "imagePath": "/products/beverages/brooke-bond-taj-mahal-tea-500g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Brooke-Bond-Taj-Mahal-Tea-500g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BRITANNIA GOOD DAY RICH BUTTER 75g PACK BY SEABIZ",
+      "slug": "britannia-good-day-rich-butter-75g-pack",
+      "imagePath": "/products/snacks-biscuits/britannia-good-day-rich-butter-75g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Britannia-Good-Day-Rich-Butter-Cookies-75g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN CHICKEN TIKKA MASALA 50g PACK BY SEABIZ",
+      "slug": "shan-chicken-tikka-masala-50g-pack",
+      "imagePath": "/products/masala-spices/shan-chicken-tikka-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Chicken-Tikka-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "MAGGI 2 MINUTES MASALA NOODLES 70g POUCH BY SEABIZ",
+      "slug": "maggi-2-minutes-masala-noodles-70g-pouch",
+      "imagePath": "/products/masala-spices/maggi-2-minutes-masala-noodles-70g-pouch.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/MAGGI-2-minute-Instant-Masala-Noodles-70g-Pouch-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "JACOBS KRONUNG GROUND COFFEE 500g BY SEABIZ",
+      "slug": "jacobs-kronung-ground-coffee-500g",
+      "imagePath": "/products/beverages/jacobs-kronung-ground-coffee-500g.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Jacobs-Kronung-Ground-Coffee-500gm-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "DOVE ESSENTIAL NOURISHMENT BODY LOTION 250ml BY SEABIZ",
+      "slug": "dove-essential-nourishment-body-lotion-250ml",
+      "imagePath": "/products/other/dove-essential-nourishment-body-lotion-250ml.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Dove-Deep-Care-Complex-Essential-Nourishment-Body-Lotion-250ml-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "BOOST ENERGY &#038; NUTRITION DRINK 500g JAR BY SEABIZ",
+      "slug": "boost-energy-nutrition-drink-500g-jar",
+      "imagePath": "/products/beverages/boost-energy-nutrition-drink-500g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Boost-Energy-Nutrition-Drink-Jar-500g-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "INDIA GATE CLASSIC BASMATI RICE 5kg BAG BY SEABIZ",
+      "slug": "india-gate-classic-basmati-rice-5kg-bag",
+      "imagePath": "/products/dairy/india-gate-classic-basmati-rice-5kg-bag.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/India-Gate-Basmati-Rice-Classic-5kg-Bag-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HALDIRAMS NAGPUR RASMALAI 1KG TIN BY SEABIZ",
+      "slug": "haldiram-nagpur-rasmalai-1kg",
+      "imagePath": "/products/snacks-biscuits/haldiram-nagpur-rasmalai-1kg.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/Haldirams-Nagpur-Rasmalai-1kg-Tin-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "GILLETE MACH3 NEW RAZOR BLADE BY SEABIZ",
+      "slug": "gillete-mach3-new-razor-blade-1-count",
+      "imagePath": "/products/other/gillete-mach3-new-razor-blade-1-count.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Gillette-Mach3-New-Blade-Razor-1-Count-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "AMUL LASSI 1L CARTON PACK OF 12pcs BY SEABIZ",
+      "slug": "amul-lassi-1l-carton-pack-of-12",
+      "imagePath": "/products/dairy/amul-lassi-1l-carton-pack-of-12.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Amul-Lassi-1L-Pack-of-12-Carton-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "AMUL LASSI 200ml CARTON PACK OF 27pcs BY SEABIZ",
+      "slug": "amul-lassi-200ml-carton-pack-of-27",
+      "imagePath": "/products/dairy/amul-lassi-200ml-carton-pack-of-27.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Amul-Lassi-200ml-Pack-of-27-Carton-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "TOBLERONE MILK CHOCOLATE 100g BY SEABIZ",
+      "slug": "toblerone-milk-chocolate-100-gm",
+      "imagePath": "/products/sweets-chocolate/toblerone-milk-chocolate-100-gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/TOBLERONE-100-gms1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NUTELLA FERRERO HAZELNUT SPREAD WITH COCOA 350g, BY SEABIZ",
+      "slug": "nutella-ferroro-hazelnut-spread-with-cocoa-350g-jar",
+      "imagePath": "/products/sweets-chocolate/nutella-ferroro-hazelnut-spread-with-cocoa-350g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Nutella-Ferrero-Spread-Chocolate-350g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "CADBURY DAIRY MILK HAZELNUT 165g BY SEABIZ",
+      "slug": "cadbury-dairy-milk-hazelnut-65-gm",
+      "imagePath": "/products/sweets-chocolate/cadbury-dairy-milk-hazelnut-65-gm.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/07/CADBURY-DAIRY-MILK-HAZELNUT-165-GM3.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "AMUL MASTI SPICE BUTTERMILK 200ml, 27 PACKS BY SEABIZ",
+      "slug": "amul-masti-spiced-buttermilk-200ml-pack-of-27",
+      "imagePath": "/products/dairy/amul-masti-spiced-buttermilk-200ml-pack-of-27.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Amul-Masti-Spiced-Buttermilk-200ml-Pack-of-27-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "HORLICKS HEALTH &#038; NUTRITION DRINK 500g JAR BY SEABIZ",
+      "slug": "horlicks-health-nutrition-drink-500g-jar",
+      "imagePath": "/products/beverages/horlicks-health-nutrition-drink-500g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Horlicks-Health-Nutrition-Drink-500g-Jar-Classic-Malt-Flavor-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "CHING&#8217;S VEG HAKKA NOODLES 140g PACK BY SEABIZ",
+      "slug": "chings-veg-hakka-noodles-140gm-pack",
+      "imagePath": "/products/grocery/chings-veg-hakka-noodles-140gm-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Chings-Veg-Hakka-Noodles-140gm-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "EVEREST SABJI MASALA 100g PACK BY SEABIZ",
+      "slug": "everest-sabji-masala-100g-pack",
+      "imagePath": "/products/masala-spices/everest-sabji-masala-100g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Everest-Sabji-Masala-Powder-100g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SHAN BOMBAY BIRYANI MASALA 60g PACK BY SEABIZ",
+      "slug": "shan-bombay-biryani-masala-50g-pack",
+      "imagePath": "/products/masala-spices/shan-bombay-biryani-masala-50g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Shan-Bombay-Biryani-Masala-50g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "NESTLE COFFEE MATE CREAMER 400g JAR BY SEABIZ",
+      "slug": "nestle-coffee-mate-creamer-400g-jar",
+      "imagePath": "/products/sweets-chocolate/nestle-coffee-mate-creamer-400g-jar.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Nestle-Coffee-Mate-Creamer-400g-Jar-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "LIJJAT PUNJABI PAPAD MASALA 200g PACK BY SEABIZ",
+      "slug": "lijjat-punjabi-papad-masala-200g-pack",
+      "imagePath": "/products/snacks-biscuits/lijjat-punjabi-papad-masala-200g-pack.jpg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/10/Lijjat-Punjabi-Masala-Papad-200g-Pack-Image-1.jpg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    },
+    {
+      "product": "SAFA MANGO DRINK POWDER 500g BY SEABIZ",
+      "slug": "safa-instant-drink-powder-pouch-mango-500g",
+      "imagePath": "/products/beverages/safa-instant-drink-powder-pouch-mango-500g.jpeg",
+      "sourceImage": "https://seabiz.sg/wp-content/uploads/2023/09/Safa-Instant-Drink-Powder-Mango-500g-Image.jpeg",
+      "resolution": "N/A",
+      "status": "GOOD"
+    }
+  ]
+}

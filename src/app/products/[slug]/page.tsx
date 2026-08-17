@@ -1,10 +1,10 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowLeft, Package, Globe, CheckCircle } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ProductCard } from "@/components/ProductCard";
+import { ProductGallery } from "@/components/ProductGallery";
 import { getProductBySlug, getRelatedProducts, getAllSlugs } from "@/lib/product-utils";
 
 export async function generateStaticParams() {
@@ -63,23 +63,14 @@ export default async function ProductDetailPage({
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 mb-32">
           
-          {/* Left: Image (45-50% width via grid) */}
-          <div className="relative aspect-[3/4] w-full bg-[var(--color-surface)] border border-white/5 overflow-hidden group">
-            <Image 
-              src={product.image}
-              alt={product.name}
-              fill
-              className="object-cover saturate-50 group-hover:saturate-100 transition-all duration-700 hover:scale-105"
-              priority
+          {/* Left: Product Gallery */}
+          <div>
+            <ProductGallery
+              mainImage={product.image}
+              galleryImages={product.gallery}
+              productName={product.name}
+              productCode={product.productCode}
             />
-            {/* Dark overlay at bottom for contrast */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-primary-dark)]/80 via-transparent to-transparent opacity-60" />
-            
-            <div className="absolute bottom-6 left-6">
-               <span className="font-heading text-6xl text-white/20 select-none">
-                 {product.productCode}
-               </span>
-            </div>
           </div>
 
           {/* Right: Content */}

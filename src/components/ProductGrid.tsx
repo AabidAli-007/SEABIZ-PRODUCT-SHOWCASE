@@ -69,18 +69,18 @@ export function ProductGrid({ products, categories }: ProductGridProps) {
         </div>
 
         {/* Search */}
-        <div className="relative w-full lg:w-96 group">
-          <div className="absolute inset-y-0 left-0 flex items-center pointer-events-none">
-            <Search size={20} className={`transition-colors ${isSearchFocused ? 'text-[var(--color-magenta)]' : 'text-[var(--color-text-secondary)]'}`} />
+        <div className={`relative w-full lg:w-96 transition-all duration-500 ease-out ${isSearchFocused ? 'lg:w-[28rem] drop-shadow-[0_0_15px_rgba(212,20,105,0.15)]' : ''}`}>
+          <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none z-10">
+            <Search size={20} className={`transition-colors duration-300 ${isSearchFocused ? 'text-[var(--color-magenta)]' : 'text-[var(--color-text-secondary)]'}`} />
           </div>
           <input
             type="text"
-            placeholder="Search catalogue..."
+            placeholder="Search products, brands, categories..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             onFocus={() => setIsSearchFocused(true)}
             onBlur={() => setIsSearchFocused(false)}
-            className="w-full pl-10 pr-4 py-3 bg-transparent border-b border-[var(--color-text-secondary)] focus:outline-none focus:border-[var(--color-magenta)] text-[var(--color-text-primary)] font-medium transition-all"
+            className={`w-full pl-12 pr-4 py-4 bg-[#0A0A0F]/60 backdrop-blur-md border border-white/10 rounded-xl focus:outline-none focus:border-[var(--color-magenta)]/50 focus:bg-[#0A0A0F]/80 text-[var(--color-text-primary)] font-medium transition-all duration-300 ${isSearchFocused ? 'shadow-[inset_0_0_20px_rgba(124,58,237,0.05)]' : ''}`}
           />
         </div>
       </div>
@@ -96,16 +96,16 @@ export function ProductGrid({ products, categories }: ProductGridProps) {
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
         >
           <AnimatePresence mode="popLayout">
-            {filteredProducts.map((product) => (
+            {filteredProducts.map((product, index) => (
               <motion.div
                 key={product.id}
                 layout
-                initial={{ opacity: 0, y: 50 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, scale: 0.9 }}
-                transition={{ duration: 0.5, type: "spring", bounce: 0 }}
+                initial={{ opacity: 0, y: 40, scale: 0.95 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -20, scale: 0.9 }}
+                transition={{ duration: 0.4, type: "spring", bounce: 0.1, delay: index * 0.05 }}
               >
-                <ProductCard product={product} />
+                <ProductCard product={product} index={index} />
               </motion.div>
             ))}
           </AnimatePresence>

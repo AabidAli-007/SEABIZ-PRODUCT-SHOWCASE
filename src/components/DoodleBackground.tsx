@@ -23,30 +23,30 @@ export default function DoodleBackground() {
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
       {/* background layer */}
       <motion.div style={{ y: bgY }} className="absolute inset-0 doodle-layer">
-        <div className="absolute top-0 left-0 opacity-40 w-1/3 -translate-x-6 -translate-y-6">
+        <div className="absolute top-0 left-0 w-1/3 -translate-x-6 -translate-y-6">
           <GlobeDoodle />
         </div>
-        <div className="absolute bottom-0 right-0 opacity-40 w-1/3 translate-x-6 translate-y-6">
+        <div className="absolute bottom-0 right-0 w-1/3 translate-x-6 translate-y-6">
           <CoffeeDoodle />
         </div>
       </motion.div>
 
       {/* midground layer */}
       <motion.div style={{ y: midY }} className="absolute inset-0 doodle-layer">
-        <div className="absolute top-20 right-10 w-1/4 opacity-90">
+        <div className="absolute top-20 right-10 w-1/4">
           <MegaphoneDoodle />
         </div>
-        <div className="absolute left-6 top-40 w-1/5 opacity-90">
+        <div className="absolute left-6 top-40 w-1/5">
           <GrowthChartDoodle />
         </div>
       </motion.div>
 
       {/* foreground accents */}
       <motion.div style={{ y: fgY }} className="absolute inset-0 doodle-layer">
-        <div className="absolute left-12 bottom-20 w-40 opacity-80">
+        <div className="absolute left-12 bottom-20 w-40">
           <HandshakeDoodle />
         </div>
-        <div className="absolute right-24 top-28 w-36 opacity-80">
+        <div className="absolute right-24 top-28 w-36">
           <ArrowDoodle />
         </div>
       </motion.div>
